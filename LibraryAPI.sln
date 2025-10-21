@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryAPI", "LibraryAPI.csproj", "{FECBC99F-51E7-48AD-86B5-B61A8AF0A31E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FECBC99F-51E7-48AD-86B5-B61A8AF0A31E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FECBC99F-51E7-48AD-86B5-B61A8AF0A31E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FECBC99F-51E7-48AD-86B5-B61A8AF0A31E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FECBC99F-51E7-48AD-86B5-B61A8AF0A31E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
